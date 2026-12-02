@@ -1,6 +1,6 @@
 {
-  "version": "1.6.112",
-  "digest": "sha256:f28a4f4dea8fa25adac59b04f985f167931f70ee8f7eb01ff68542265ce90e66",
+  "version": "1.6.113",
+  "digest": "sha256:40d2169e7bfa00863d4245fdbfd208cd05696adb24125a4a4036154ae95bc681",
   "image": "xiaoluya/wuyou-aftersale:1.0.0",
   "note": "内置联系作者与打赏入口"
 }
