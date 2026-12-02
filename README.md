@@ -23,7 +23,7 @@ docker compose up -d
 - 飞牛 FPK 安装时由应用数据目录统一管理。
 ## Docker Hub
 ```text
-xiaoluya/wuyou-aftersale:1.6.114
+xiaoluya/wuyou-aftersale:1.6.115
 xiaoluya/wuyou-aftersale:1.0.0
 xiaoluya/wuyou-aftersale:latest
 ```
