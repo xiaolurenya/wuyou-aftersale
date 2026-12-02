@@ -1,6 +1,6 @@
 services:
   aftersale:
-    image: xiaoluya/wuyou-aftersale:1.0.0@sha256:9fe9f4b35a3837a5367398582e5167f26cfc46febc702e69a2233c1aa9274005
+    image: xiaoluya/wuyou-aftersale:1.0.0@sha256:394c7826f27c970ee3783f27ef4da7dcb0f5d2c1367afdd2f5cbb214e17a7c7b
     container_name: wuyou-aftersale
     restart: unless-stopped
     ports:
