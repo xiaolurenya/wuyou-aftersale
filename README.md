@@ -31,7 +31,7 @@
 ```yaml
 services:
   aftersale:
-    image: xiaoluya/wuyou-aftersale:1.0.0@sha256:f28a4f4dea8fa25adac59b04f985f167931f70ee8f7eb01ff68542265ce90e66
+    image: xiaoluya/wuyou-aftersale:1.0.0@sha256:40d2169e7bfa00863d4245fdbfd208cd05696adb24125a4a4036154ae95bc681
     container_name: wuyou-aftersale
     restart: unless-stopped
     ports:
@@ -65,8 +65,8 @@ http://设备IP:3650
 
 ## 飞牛 FPK
 
-- `Shouhoubao-1.6.112-x86-Feiniu.fpk`：x86 / amd64 飞牛 NAS
-- `Shouhoubao-1.6.112-arm-Feiniu.fpk`：ARM / aarch64 飞牛 NAS
+- `Shouhoubao-1.6.113-x86-Feiniu.fpk`：x86 / amd64 飞牛 NAS
+- `Shouhoubao-1.6.113-arm-Feiniu.fpk`：ARM / aarch64 飞牛 NAS
 
 ## 数据
 
@@ -77,7 +77,7 @@ http://设备IP:3650
 ## Docker Hub
 
 ```text
-xiaoluya/wuyou-aftersale:1.6.112
+xiaoluya/wuyou-aftersale:1.6.113
 xiaoluya/wuyou-aftersale:1.0.0
 xiaoluya/wuyou-aftersale:latest
 ```
@@ -85,6 +85,6 @@ xiaoluya/wuyou-aftersale:latest
 当前 digest：
 
 ```text
-sha256:f28a4f4dea8fa25adac59b04f985f167931f70ee8f7eb01ff68542265ce90e66
+sha256:40d2169e7bfa00863d4245fdbfd208cd05696adb24125a4a4036154ae95bc681
 ```
 
