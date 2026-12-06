@@ -1,6 +1,7 @@
 {
-  "version": "1.6.116",
-  "digest": "sha256:342d0194e3568985d23315b6938d6babb9a78212cf8f2773f45ecc00a84f3795",
-  "image": "xiaoluya/wuyou-aftersale:1.0.0",
-  "note": "内置联系作者与打赏入口"
+  "version": "1.6.118",
+  "digest": "sha256:0b0e8d699f5d1ed30729ddf5a328f54d8549d6058579ade515d5dcf259322c06",
+  "image": "xiaoluya/shouhoubao:1.0.0",
+  "released_at": "2026-12-06T23:46:51.634Z",
+  "note": "应用中心提交审核后从应用中心更新；本地手动 fpk 不能覆盖应用中心版本。双架构镜像 amd64+arm64 均为 1.6.118 修复内容。"
 }
