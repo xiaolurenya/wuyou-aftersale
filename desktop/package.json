@@ -1,0 +1,41 @@
+{
+  "name": "wuyou-aftersale-desktop",
+  "version": "1.6.5",
+  "private": true,
+  "description": "无忧商服通 桌面客户端",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.wuyou.aftersale",
+    "productName": "无忧商服通",
+    "copyright": "Copyright © 2026",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "renderer/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "无忧商服通",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
