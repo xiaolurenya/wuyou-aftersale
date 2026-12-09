@@ -1,6 +1,6 @@
 {
   "version": "1.6.119",
-  "digest": "sha256:820e6ad098efddfcb518a4087954ecaeee2aaccfa47bab59ddf4ba0783aefa69",
+  "digest": "sha256:4e08320abf0dc87e302a70dff1fa17ab2065d012c2370eabd707d47a5ff1bd66",
   "image": "xiaoluya/shouhoubao:1.0.0",
   "released_at": "2026-12-07T01:31:55Z",
   "note": "最终修复版：教程弹窗高对比/只弹一次、空库圆环；飞牛 FPK 审核安全版，不挂载 docker.sock；双架构 amd64+arm64。"

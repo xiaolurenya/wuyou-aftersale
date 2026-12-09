@@ -1,6 +1,6 @@
 services:
   wuyou-aftersale:
-    image: xiaoluya/shouhoubao:1.0.0@sha256:820e6ad098efddfcb518a4087954ecaeee2aaccfa47bab59ddf4ba0783aefa69
+    image: xiaoluya/shouhoubao:1.0.0@sha256:4e08320abf0dc87e302a70dff1fa17ab2065d012c2370eabd707d47a5ff1bd66
     container_name: wuyou-aftersale
     restart: unless-stopped
     ports:
