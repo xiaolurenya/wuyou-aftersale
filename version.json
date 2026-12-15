@@ -1,7 +1,7 @@
 {
-  "version": "1.6.119",
-  "digest": "sha256:4e08320abf0dc87e302a70dff1fa17ab2065d012c2370eabd707d47a5ff1bd66",
+  "version": "1.6.122",
+  "digest": "sha256:ba3405d1bb68cc2b77dcc6ac4ed900c083e1b273f8e32326d81d456c583f13a2",
   "image": "xiaoluya/shouhoubao:1.0.0",
-  "released_at": "2026-12-07T01:31:55Z",
-  "note": "最终修复版：教程弹窗高对比/只弹一次、空库圆环；飞牛 FPK 审核安全版，不挂载 docker.sock；双架构 amd64+arm64。"
+  "released_at": "2026-12-15T03:40:49Z",
+  "note": "新增历年查询、首页按年度统计、产品返修率（型号自动合并、年度/品牌筛选）；修复返回录入换新不保存、打印明细返回日期筛选与排序、任意检索日期查询/清空日期/自动查询；移除 AI 智能助手；双架构 amd64+arm64；无 docker.sock。"
 }

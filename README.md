@@ -23,14 +23,14 @@ docker compose up -d
 - 飞牛 FPK 安装时由应用数据目录统一管理。
 ## Docker Hub
 ```text
-xiaoluya/shouhoubao:1.6.118
 xiaoluya/shouhoubao:1.0.0
 xiaoluya/shouhoubao:latest
 ```
 
 
-## v1.6.118 最终修复
-- 教程弹窗深色高对比，刷新不再重复弹出；
-- 空库数据大屏圆环不再显示「1 总登记」；
-- 飞牛 FPK 审核安全版不挂载 /var/run/docker.sock；
-- Docker 镜像 digest：sha256:0ae43d2d146d9184b5a118f0aa246952d19e928989c220dbe6893295a03c1864（amd64 + arm64）。
+## v1.6.122
+- 新增历年查询、首页按年度统计；产品返修率图示（同型号写法自动合并、年度/品牌筛选）；
+- 修复返回录入勾选换新不保存、打印明细按返回日期查询与排序；
+- 任意检索优化：日期按登记或返回日期匹配、清空日期、输入/下拉自动查询；
+- 移除 AI 智能助手；
+- Docker 镜像 digest：sha256:ba3405d1bb68cc2b77dcc6ac4ed900c083e1b273f8e32326d81d456c583f13a2（amd64 + arm64）。
